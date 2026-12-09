@@ -1,0 +1,14 @@
+{
+ "id": "food-dk",
+ "country": "DK",
+ "langs": [
+  "da"
+ ],
+ "name": "Frida",
+ "source": "Frida fooddata.dk, DTU Fødevareinstituttet (National Food Institute, Technical University of Denmark)",
+ "url": "https://frida.fooddata.dk",
+ "license": "Not yet known – asked DTU Fødevareinstituttet",
+ "license_url": "https://frida.fooddata.dk",
+ "credit": "Næringsindhold fra Frida fooddata.dk, DTU Fødevareinstituttet.",
+ "checked": "2026-12-09"
+}
