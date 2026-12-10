@@ -5,15 +5,15 @@ build-backend = "setuptools.build_meta"
 [project]
 name = "ovos-teacher-data-food-dk"
 version = "0.1.0a1"
-description = "What is in the food – nutrients per 100 g from Frida (Denmark) – as a data package for Emkay's Cooking Teacher (ovos-teacher-core)."
+description = "What is in the food – nutrients per 100 g from Frida (Denmark) – as a data package for Emkay's Cooking Teacher and Tooth Teacher (ovos-teacher-core)."
 readme = "README.md"
-license = {text = "Apache-2.0 (code); data: Not yet known"}
+license = {text = "Apache-2.0 (code); data: CC BY 4.0"}
 authors = [{name = "emkay-voice"}]
 maintainers = [{name = "Andreas Lorensen"}]
 requires-python = ">=3.10"
 keywords = ["ovos", "openvoiceos", "emkay", "teacher", "data", "food", "nutrition", "food-composition", "denmark"]
 classifiers = [
-    "Development Status :: 2 - Pre-Alpha",
+    "Development Status :: 3 - Alpha",
     "Intended Audience :: Education",
     "Programming Language :: Python :: 3",
     "Topic :: Education",
@@ -26,7 +26,7 @@ build = ["openpyxl"]
 
 [project.urls]
 Homepage = "https://github.com/emkay-voice/ovos-teacher-data-food-dk"
-Source = "https://frida.fooddata.dk"
+Source = "https://doi.org/10.11583/DTU.32312844"
 Teacher = "https://github.com/emkay-voice/ovos-skill-cooking-teacher"
 
 [project.entry-points."ovos.teacher.data"]

@@ -5,10 +5,10 @@
   "da"
  ],
  "name": "Frida",
- "source": "Frida fooddata.dk, DTU Fødevareinstituttet (National Food Institute, Technical University of Denmark)",
- "url": "https://frida.fooddata.dk",
- "license": "Not yet known – asked DTU Fødevareinstituttet",
- "license_url": "https://frida.fooddata.dk",
- "credit": "Næringsindhold fra Frida fooddata.dk, DTU Fødevareinstituttet.",
- "checked": "2026-12-09"
+ "source": "The Danish Food Composition Database (Frida), version 6.1, May 2026 – DTU Fødevareinstituttet (National Food Institute, Technical University of Denmark)",
+ "url": "https://doi.org/10.11583/DTU.32312844",
+ "license": "CC BY 4.0",
+ "license_url": "https://creativecommons.org/licenses/by/4.0/",
+ "credit": "Næringsindhold fra Fødevaredatabanken (Frida), version 6.1, maj 2026, DTU Fødevareinstituttet (CC BY 4.0). Nutrient values from the Danish Food Composition Database, version 6.1, May 2026, National Food Institute, Technical University of Denmark (CC BY 4.0).",
+ "checked": "2026-12-10"
 }
