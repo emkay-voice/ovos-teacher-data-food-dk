@@ -968,6 +968,30 @@
     "sugar": 59.5
    }
   },
+  "milk_chocolate": {
+   "code": "675",
+   "name": "Chokolade, fløde",
+   "per_100g": {
+    "energy_kj": 2278.02,
+    "energy_kcal": 545.37,
+    "protein": 7.1,
+    "carbohydrate": 57.78,
+    "fibre": 0.4,
+    "fat": 31.67,
+    "vitamin_a": 107.5,
+    "vitamin_d": 0.0,
+    "folate": 7.0,
+    "vitamin_b12": 0.0,
+    "vitamin_c": 0.0,
+    "sodium": 127.0,
+    "potassium": 442.0,
+    "calcium": 195.4,
+    "magnesium": 55.0,
+    "iron": 1.49,
+    "zinc": 1.55,
+    "sugar": 59.5
+   }
+  },
   "crisps": {
    "code": "132",
    "name": "Kartoffelchips, grove",

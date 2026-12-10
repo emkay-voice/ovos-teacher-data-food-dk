@@ -28,7 +28,7 @@ FOODS = {
     "chicken": 795, "fish": 72, "egg": 1665, "beans": 1810, "lentils": 1807, "milk": 33,
     "cheese": 148, "yoghurt": 12, "butter": 1052, "oil": 1483, "sweets": 1118, "cake": 281,
     "fizzy_drink": 1889, "salmon": 30, "beef": 818, "peas": 55, "spinach": 50, "kiwi": 1858,
-    "blueberries": 1848, "avocado": 616, "chocolate": 675, "crisps": 132, "orange_juice": 1863,
+    "blueberries": 1848, "avocado": 616, "chocolate": 675, "milk_chocolate": 675, "crisps": 132, "orange_juice": 1863,
     "honey": 1176, "liver_paste": 1010, "peanut_butter": 1162,
     # the Tooth Teacher's
     "apple_juice": 194, "squash": 1893, "chocolate_milk": 1107, "energy_drink": 2384,
